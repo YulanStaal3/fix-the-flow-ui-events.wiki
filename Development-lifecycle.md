@@ -16,6 +16,10 @@ Ik heb mijn interacties gemaakt met CSS en JavaScript. Ik heb dit gedaan door de
 
 # Integreren 
 
+Ik heb in GitHub een commit message ingevoerd, deze commit naar GitHub gestuurd door te pushen. Ik ben heel dom vergeten dit per element te doen, en heb dit dus op het eind in 1x moeten doen. Dit is een goeie les voor mezelf voor de volgende keer. :)
 
+# Testen
+
+Ik heb per element gekeken of ze goed werken en of ze doen wat ik wil. Ook heb ik getest of de versie die ik online heb gezet ook via GitHub pages werkt. En dit deed het allemaal goed.
 
 
