@@ -12,7 +12,7 @@ Mijn schetsen:
 
 # Bouwen
 
-Ik heb mijn interacties gemaakt met CSS en JavaScript. Ik heb dit gedaan door de /assets/script/main.js en /assets/style/style.css aan te vullen met mijn eigen code. Ook heb ik per element een andere .class voor de CSS geschreven en verschillende variabelen namen bedacht voor de JavaScript, zodat mijn codes niet door elkaar gingen lopen. 
+Ik heb mijn interacties gemaakt met CSS en JavaScript. Ik heb dit gedaan door de /assets/script/main.js en /assets/style/style.css aan te vullen met mijn eigen code. Ook heb ik per element een andere .class voor de CSS geschreven en verschillende variabelen namen bedacht, zodat mijn codes niet door elkaar gingen lopen. 
 
 # Integreren 
 
